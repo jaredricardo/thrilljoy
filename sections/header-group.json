@@ -24,15 +24,24 @@
         },
         "text_Ewnd7W": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "Buy 3 PIXL, Get 1 Free! Offer ends 12/10!",
+            "link": "shopify://collections/pixl"
+          }
+        },
+        "text_6rwahE": {
+          "type": "text",
+          "settings": {
+            "text": "Tear into Cyber Monday with free Shipping Sitewide! Offer ends 12/1!",
             "link": "shopify://collections/pixl"
           }
         }
       },
       "block_order": [
         "text_Ki6fR6",
-        "text_Ewnd7W"
+        "text_Ewnd7W",
+        "text_6rwahE"
       ],
       "name": "Scrolling Announcement",
       "settings": {
