@@ -109,8 +109,8 @@
         "carousel_6bndBa": {
           "type": "carousel",
           "settings": {
-            "desktop_image": "shopify://shop_images/D-121426-NOTIF-Hero-2000x750.png",
-            "mobile_image": "shopify://shop_images/D-121426-NOTIF-Hero-2500x1536.png",
+            "desktop_image": "shopify://shop_images/D-121426-NOTIF-Hero-2000x750_5ef829c0-9dbf-4caa-bf69-e9acaf8e41ed.png",
+            "mobile_image": "shopify://shop_images/D-121426-NOTIF-Hero-2500x1536_9b53998f-3ea5-4dd6-aa7a-5e1a4c183b99.png",
             "image_overlay_opacity": 0,
             "mobile_min_height": 0,
             "complete_center": false,
