@@ -46,6 +46,7 @@
         },
         "carousel_ynN3x3": {
           "type": "carousel",
+          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/D-112726-PIXL-Hero-2000x750.png",
             "mobile_image": "shopify://shop_images/D-112726-PIXL-Hero-2500x1536.png",
