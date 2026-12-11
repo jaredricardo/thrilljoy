@@ -23,6 +23,24 @@
 
   assign compare_at_price = target.compare_at_price
   assign price = target.price | default: 1999
+  assign special_strike_applied = false
+  if target != null and compare_at_price == blank and product.quantity_price_breaks_configured? != true and product.type != 'Loyalty' and product.type != 'loyalty'
+    for tag in product.tags
+      assign tag_prefix = tag | slice: 0, 16
+      if tag_prefix == 'special-strike--'
+        assign discount_text = tag | remove_first: 'special-strike--'
+        assign non_digits = discount_text | remove: '0' | remove: '1' | remove: '2' | remove: '3' | remove: '4' | remove: '5' | remove: '6' | remove: '7' | remove: '8' | remove: '9'
+        assign discount_percent = discount_text | plus: 0
+        if discount_text != blank and non_digits == blank and discount_percent > 0 and discount_percent <= 100
+          assign compare_at_price = price
+          assign discount_multiplier = 100 | minus: discount_percent
+          assign price = price | times: discount_multiplier | divided_by: 100.0 | round
+          assign special_strike_applied = true
+          break
+        endif
+      endif
+    endfor
+  endif
   assign price_min = product.price_min
   assign price_max = product.price_max
   assign available = target.available | default: false
@@ -48,7 +66,7 @@
       {%- if available == false %} price--sold-out{% endif -%}
       {%- if compare_at_price > price and product.quantity_price_breaks_configured? != true %} price--on-sale{% endif -%}
       {%- if compare_at_price > price and product.quantity_price_breaks_configured? %} volume-pricing--sale-badge{% endif -%}
-      {%- if product.price_varies == false and product.compare_at_price_varies %} price--no-compare{% endif -%}
+      {%- if product.price_varies == false and product.compare_at_price_varies and special_strike_applied == false %} price--no-compare{% endif -%}
       {%- if show_badges %} price--show-badge{% endif -%}
     "
   >
@@ -95,7 +113,7 @@
         {%- endif -%}
       </div>
       <div class="price__sale">
-        {%- unless product.price_varies == false and product.compare_at_price_varies %}
+        {%- unless product.price_varies == false and product.compare_at_price_varies and special_strike_applied == false %}
           <span class="visually-hidden visually-hidden--inline">{{ 'products.product.price.regular_price' | t }}</span>
           <span>
             <s class="price-item price-item--regular">
