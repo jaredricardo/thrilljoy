@@ -14,7 +14,6 @@
       "blocks": {
         "carousel_kPDeaw": {
           "type": "carousel",
-          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/6628-PostMalone-Hero-2000x750.png",
             "mobile_image": "shopify://shop_images/6628-PostMalone-Hero-2500x1536.png",
@@ -46,7 +45,6 @@
         },
         "carousel_JyW83q": {
           "type": "carousel",
-          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/D-121126-HolidayBundle-Hero-2000x750.png",
             "mobile_image": "shopify://shop_images/D-121126-HolidayBundle-Hero-2500x1536.png",
