@@ -266,6 +266,7 @@
         },
         "carousel_pGLxXh": {
           "type": "carousel",
+          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/6858-PIXL-LIVE-Hero-2000x750.png",
             "mobile_image": "shopify://shop_images/6858-PIXL-LIVE-Hero-2500x1536.png",
