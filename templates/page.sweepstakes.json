@@ -124,6 +124,7 @@
     },
     "sweepstakes_countdown_and_banner_37aTNr": {
       "type": "sweepstakes-countdown-and-banner",
+      "disabled": true,
       "name": "LAUNCH Sweepstakes banner",
       "settings": {
         "section_anchor_id": "",
@@ -143,6 +144,7 @@
     },
     "pineraffle_linked_entry_form_tg9cLp": {
       "type": "pineraffle-linked-entry-form",
+      "disabled": true,
       "name": "LAUNCH Custom Pine Raffle Form",
       "settings": {
         "raffle_image": "shopify://shop_images/6619-Thrilljoy-PIX_-Invincible-Allen-the-Alien-_Hero_-front_1_1.png",
@@ -152,6 +154,7 @@
     },
     "50_50_with_html_zKyLEG": {
       "type": "50-50-with-html",
+      "disabled": true,
       "custom_css": [
         "@media screen and (max-width: 768px) {.col:first-child {max-width: 80%; }}"
       ],
@@ -173,8 +176,32 @@
         "html_content": "<style>\n    [data-section-id=\"{{ section.id }}\"] .header-html-content  {\n        text-align: center;\n        margin-bottom: 30px;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area {\n        text-align: center;\n        display: flex;\n        flex-direction: column;\n        gap: 40px;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-1 {\n        font-size: 43px;\n        font-weight: 700;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-2 {\n        font-size: 33px;\n        font-weight: 400;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-3 {\n        font-size: 43px;\n        font-weight: 400;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-4 {\n        font-size: 45px;\n        font-weight: 600;\n        margin-bottom: 2rem !important;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-5 {\n        font-size: 52px;\n        font-weight: 700;\n        border: 3px solid white;\n        border-radius: 9px;\n        padding: 2rem 3.5rem;\n        margin-top: 1rem;\n    }\n    @media screen and (max-width: 768px) {\n        [data-section-id=\"{{ section.id }}\"] .header-html-content .h3-1 {\n            font-size: 26px;\n            margin-bottom: 0.5rem;\n        }\n        [data-section-id=\"{{ section.id }}\"] .header-html-content .h3-2 {\n            font-size: 19px;\n            font-weight: 400;\n        }\n       [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-3 {\n            font-size: 26px;\n            margin-bottom: 10px;\n        }\n        [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-4 {\n            font-size: 28px;\n\n        }\n        [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-5 {\n            font-size: 30px;\n            padding: 1rem;\n        }\n    }\n</style>\n<div class=\"html-content-area\">\n    <div class=\"desktop-only\">\n        <h3 class=\"h3-1\">TEAR INTO THE THRILL</h3>\n        <h3 class=\"h3-2\">LIMITED EDITION COLLECTIBLES</h3>\n    </div>\n    <div>\n        <h3 class=\"h3-3\">ONLY 9999 TOTAL</h3>\n        <h3 class=\"h3-4\">1/6 CHANCE OF CHASE</h3>\n        <h3 class=\"h3-5\">1 OF 1 HYPER RARE</h3>\n    </div>\n</div>"
       }
     },
+    "50_50_with_html_ceb8KX": {
+      "type": "50-50-with-html",
+      "custom_css": [
+        "@media screen and (max-width: 768px) {.col:first-child {max-width: 80%; }}"
+      ],
+      "name": "SWEEPS OVER",
+      "settings": {
+        "section_anchor_id": "",
+        "bg_color": "#000000",
+        "bg_image_repeat": false,
+        "text_color": "#ffffff",
+        "padding_y_desktop": 80,
+        "padding_y_mobile": 30,
+        "left_column_width": 35,
+        "right_column_width": 65,
+        "switch_columns": false,
+        "image": "shopify://shop_images/image_9.png",
+        "video": "shopify://files/videos/PIX-360-6628-CC-726x974-v2.mp4",
+        "image_link": "",
+        "header_html_content": "<div class=\"header-html-content mobile-only\">\n        <h3 class=\"h3-1\">SWEEPSTAKES CLOSED</h3> <h3 class=\"h3-1\"> GOOD LUCK!</h3>\n</div>",
+        "html_content": "<style>\n    [data-section-id=\"{{ section.id }}\"] .header-html-content  {\n        text-align: center;\n        margin-bottom: 30px;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area {\n        text-align: center;\n        display: flex;\n        flex-direction: column;\n        gap: 40px;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-1 {\n        font-size: 43px;\n        font-weight: 700;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-2 {\n        font-size: 33px;\n        font-weight: 400;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-3 {\n        font-size: 43px;\n        font-weight: 400;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-4 {\n        font-size: 45px;\n        font-weight: 600;\n        margin-bottom: 2rem !important;\n    }\n    [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-5 {\n        font-size: 52px;\n        font-weight: 700;\n        border: 3px solid white;\n        border-radius: 9px;\n        padding: 2rem 3.5rem;\n        margin-top: 1rem;\n    }\n    @media screen and (max-width: 768px) {\n        [data-section-id=\"{{ section.id }}\"] .header-html-content .h3-1 {\n            font-size: 26px;\n            margin-bottom: 0.5rem;\n        }\n        [data-section-id=\"{{ section.id }}\"] .header-html-content .h3-2 {\n            font-size: 19px;\n            font-weight: 400;\n        }\n       [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-3 {\n            font-size: 26px;\n            margin-bottom: 10px;\n        }\n        [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-4 {\n            font-size: 28px;\n\n        }\n        [data-section-id=\"{{ section.id }}\"] .html-content-area .h3-5 {\n            font-size: 30px;\n            padding: 1rem;\n        }\n    }\n</style>\n<div class=\"html-content-area\">\n    <div class=\"desktop-only\">\n        <h3 class=\"h3-1\">SWEEPSTAKES CLOSED</h3> <h3 class=\"h3-1\"> GOOD LUCK!</h3>\n    </div>\n</div>"
+      }
+    },
     "image_on_image_H7nzcj": {
       "type": "image-on-image",
+      "disabled": true,
       "name": "Image on Image",
       "settings": {
         "section_anchor_id": "",
@@ -218,6 +245,7 @@
         "expansion_item_XiQ3CN",
         "expansion_item_HUKTXX"
       ],
+      "disabled": true,
       "name": "LAUNCH Button Text Expansion",
       "settings": {
         "section_anchor_id": "",
@@ -227,6 +255,7 @@
     },
     "image_divider_section_6Bw4tt": {
       "type": "image-divider-section",
+      "disabled": true,
       "name": "LAUNCH Image Divider",
       "settings": {
         "section_anchor_id": "",
@@ -238,6 +267,7 @@
     },
     "50_50_with_html_weNHML": {
       "type": "50-50-with-html",
+      "disabled": true,
       "name": "LAUNCH 5050 with HTML",
       "settings": {
         "section_anchor_id": "",
@@ -268,6 +298,7 @@
     "sweepstakes_countdown_and_banner_37aTNr",
     "pineraffle_linked_entry_form_tg9cLp",
     "50_50_with_html_zKyLEG",
+    "50_50_with_html_ceb8KX",
     "image_on_image_H7nzcj",
     "button_text_expansion_TMk44V",
     "image_divider_section_6Bw4tt",
