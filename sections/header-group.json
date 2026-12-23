@@ -24,6 +24,7 @@
         },
         "text_Ewnd7W": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "CHECK OUT OUR HOLIDAY SHIPPING DEADLINES!",
             "link": "shopify://pages/holiday-shipping-cutoff-dates"
