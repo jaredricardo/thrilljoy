@@ -14,6 +14,7 @@
       "blocks": {
         "carousel_UFKCQb": {
           "type": "carousel",
+          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/PR-123126-2027Sale-Hero-2000x750.png",
             "mobile_image": "shopify://shop_images/PR-123126-2027Sale-Hero-2500x1536.png",
